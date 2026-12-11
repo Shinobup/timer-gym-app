@@ -23,4 +23,3 @@ Aplicación móvil de entrenamiento por intervalos desarrollada con **React Nati
    ```bash
    git clone [https://github.com/Shinobup/timer-gym-app.git](https://github.com/Shinobup/timer-gym-app.git)
    cd timer-gym-app
-   ```

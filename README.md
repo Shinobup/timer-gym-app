@@ -1,18 +1,26 @@
 # Tabata Timer (React Native + Expo)
 
-Proyecto de práctica personal desarrollado con **React Native**, **TypeScript** y **Expo** para explorar el flujo de desarrollo móvil multiplataforma, manejo de estado con hooks y pruebas en dispositivo real (iPhone a través de Expo Go).
+Aplicación móvil de entrenamiento por intervalos desarrollada con **React Native**, **TypeScript** y **Expo**, probada en dispositivo físico iOS (iPhone 13 Pro Max) mediante Expo Go.
 
-> **Nota de práctica:** Este proyecto es un ejercicio de aprendizaje y experimentación para entender cómo funciona el ecosistema de React Native y Expo en la práctica (ciclo de componentes, timers, estilos, dependencias nativas y pruebas en teléfono). No pretende ser un producto comercial terminado.
+> **Contexto del proyecto:** Ejercicio de aprendizaje práctico realizado durante mi primer año en **Técnico en Informática**, enfocado en comprender el ciclo de vida de componentes, manejo de estado con hooks, control de temporizadores y feedback nativo en dispositivos móviles.
 
-## ¿Qué implementa?
+## Funcionalidades principales
 
-- **Fases de entrenamiento:** Preparación, Trabajo, Descanso y Descanso entre Tabatas, con transición automática o manual mediante el botón **Saltar**.
-- **Rondas y repeticiones:** Configuración de rondas por Tabata y cantidad de repeticiones de Tabata, con contador en vivo (`Tabata X/Y · Ronda A/B`).
-- **Formato `MM:SS` y validación:** Entradas de minutos y segundos con formateo a dos dígitos y cierre de teclado al tocar fuera o aplicar cambios.
-- **Feedback visual y háptico:** Colores distintos por fase, modo enfocado ocultando ajustes mientras el temporizador está activo, mensaje final `¡Buen trabajo!` y vibración con `expo-haptics` en dispositivos compatibles.
+- **Gestión de fases de entrenamiento:** Preparación, Trabajo, Descanso y Descanso entre Tabatas, con transición automática por tiempo o avance manual mediante el botón **Saltar**.
+- **Rondas y bloques repetibles:** Configuración personalizada de rondas por Tabata y repeticiones totales, con seguimiento en tiempo real (`Tabata X/Y · Ronda A/B`).
+- **Validación y experiencia móvil:** Entradas en formato `MM:SS` con autocompletado a dos dígitos y cierre automático del teclado numérico en iOS al tocar fuera o confirmar cambios.
+- **Feedback visual y háptico:** Código de colores dinámico según la fase activa, modo de lectura ampliada durante el conteo, mensaje de cierre (`¡Buen trabajo!`) y vibración nativa con `expo-haptics`.
 
-## Stack utilizado
+## Stack tecnológico
 
-- React Native + TypeScript
-- Expo / Expo Go
-- `expo-haptics`
+- **Frontend móvil:** React Native + TypeScript
+- **Entorno y pruebas:** Expo SDK 58 / Expo Go
+- **Módulos nativos:** `expo-haptics`
+
+## Cómo ejecutarlo en local
+
+1. Clonar el repositorio:
+   ```bash
+   git clone [https://github.com/Shinobup/timer-gym-app.git](https://github.com/Shinobup/timer-gym-app.git)
+   cd timer-gym-app
+   ```

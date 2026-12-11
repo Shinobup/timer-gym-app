@@ -20,6 +20,6 @@ Aplicación móvil de entrenamiento por intervalos desarrollada con **React Nati
 ## Cómo ejecutarlo en local
 
 1. Clonar el repositorio:
-   ```bash
+   ```text
    git clone [https://github.com/Shinobup/timer-gym-app.git](https://github.com/Shinobup/timer-gym-app.git)
    cd timer-gym-app
